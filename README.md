@@ -1,4 +1,4 @@
-# *Cassia angustifolia* HDF fibroblast study — molecular docking workflow
+# *Cassia angustifolia* HDF fibroblast study - molecular docking workflow
 
 This repository contains a reproducible, three-stage computational workflow for preparing phytochemical ligands, docking them to human interleukin-6 (IL-6; PDB ID **1ALU**), preparing docked complexes, and analysing protein–ligand contacts with PLIP. The computational work forms part of a broader human dermal fibroblast (HDF) study.
 
