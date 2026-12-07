@@ -2,8 +2,6 @@
 
 This repository contains a reproducible, three-stage computational workflow for preparing phytochemical ligands, docking them to human interleukin-6 (IL-6; PDB ID **1ALU**), preparing docked complexes, and analysing protein–ligand contacts with PLIP. The computational work forms part of a broader human dermal fibroblast (HDF) study.
 
-> **Research-use note:** the three files in `original_notebooks/` are preserved as uploaded. The notebooks in `notebooks/` are newly organized implementations of the finalized methodology supplied for this project. New standardized runs may not reproduce the historical docking scores exactly. Do not replace original manuscript results with newly generated results without comparison and author approval.
-
 ## Repository contents
 
 ```text
