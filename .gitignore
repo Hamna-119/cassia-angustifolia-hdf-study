@@ -1,0 +1,19 @@
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.env
+venv/
+
+# Large generated docking outputs (retain selected final outputs separately if approved)
+docking_outputs.zip
+plip_complexes.zip
+plip_reports_all_compounds.zip
+cassia_il6_docking/
+pose_conversion/
+plip_analysis/
+
+# Temporary structures and logs
+*.pdbqt
+*.sdf
+*.log
