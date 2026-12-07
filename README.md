@@ -112,6 +112,4 @@ RDKit, PDBFixer, OpenMM, Meeko, AutoDock Vina, Open Babel and PLIP. The precise 
 - PDBFixer: https://github.com/openmm/pdbfixer
 - PLIP: https://plip-tool.biotec.tu-dresden.de/
 
-## Status
 
-This repository is a workflow scaffold. The notebooks have been structured for reproducible execution, but they have not been run end-to-end in the user's Google Colab environment. Validate each stage and inspect the generated structures and reports before citing results in a manuscript.
